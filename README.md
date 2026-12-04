@@ -1,5 +1,5 @@
 # About Me:
-Hello! I’m Ryu, a fourth-year UCLA student studying Computer Science. I’m interested in artificial intelligence for robotics applications, particularly computer vision and autonomous control. I plan on pursuing a research career in these disciplines. Outside of academics, I enjoy running and cooking. Looking forward to connecting with you!
+Hello! I’m Ryu, a fourth-year UCLA student studying Computer Science. I am interested in intelligent robotic perception, navigation, and control, with a focus on safety guarantees under real-world perception and model uncertainty, with hopes to pursue a Ph.D. in these disciplines. Outside of academics, I enjoy running, bouldering, and cooking. Looking forward to connecting with you!
 
 
 ## Socials:
